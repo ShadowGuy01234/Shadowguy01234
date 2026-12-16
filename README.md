@@ -128,23 +128,13 @@ engineering.bias scalable products, measurable performance, reliable delivery
     <tr>
       <td width="50%" valign="top">
         <a href="https://www.aispark.live/">
-          <img src="https://res.cloudinary.com/dzqtx9kms/image/upload/v1770098237/aispark_uuyd1h.png" width="100%" alt="AI Spark Preview" />
+          <img src="https://raw.githubusercontent.com/ShadowGuy01234/Shadowguy01234/main/assets/aispark.png" width="100%" alt="AI Spark Preview" />
         </a>
         <h3>AI Spark MMMUT</h3>
         <p>AI/ML community platform with role-aware admin flows.</p>
         <p><strong>Role:</strong> Built RBAC auth, CMS, and event coordination modules.</p>
       </td>
       <td width="50%" valign="top">
-        <a href="https://anuragdev.xyz/">
-          <img src="https://res.cloudinary.com/dzqtx9kms/image/upload/v1770098238/portfolio_hgwuag.png" width="100%" alt="Portfolio Preview" />
-        </a>
-        <h3>Netflix Portfolio</h3>
-        <p>High-polish personal site with audience-specific experience design.</p>
-        <p><strong>Stack:</strong> React.js, Tailwind CSS, JavaScript.</p>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" valign="top">
         <a href="https://github.com/ShadowGuy01234/create-devkit">
           <img src="https://res.cloudinary.com/dzqtx9kms/image/upload/q_auto/f_auto/v1776661218/logo_vwtvx3.png" width="100%" alt="create-devkit Preview" />
         </a>
