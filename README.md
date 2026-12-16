@@ -91,12 +91,30 @@ engineering.bias scalable products, measurable performance, reliable delivery
   <table>
     <tr>
       <td width="50%" valign="top">
-        <a href="https://satyasetu.live/">
+        <a href="https://github.com/ShadowGuy01234/jobs_agent">
+          <img src="https://raw.githubusercontent.com/ShadowGuy01234/Shadowguy01234/main/assets/job-outreach-agent.jpg" width="100%" alt="Job Outreach Agent Preview" />
+        </a>
+        <h3>Job Outreach Agent</h3>
+        <p>Autonomous LangGraph outreach pipeline with multi-source job/startup discovery, fit scoring, contact enrichment, and Telegram human-in-the-loop approval.</p>
+        <p><strong>Stack:</strong> Python, LangGraph, OpenRouter, Groq, FastAPI, SQLite, Telegram Bot API, Docker.</p>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/ShadowGuy01234/EDGEMINDS_edgeminds2026internship">
+          <img src="https://raw.githubusercontent.com/ShadowGuy01234/Shadowguy01234/main/assets/codegenome-edge.jpg" width="100%" alt="CodeGenome-Edge Preview" />
+        </a>
+        <h3>CodeGenome-Edge</h3>
+        <p>Offline edge code-intelligence assistant running <code>llama3.2:1b</code> on NVIDIA Jetson Orin Nano (4GB) with AST analysis, dual-index SQLite retrieval, and 6-pass LLM evals.</p>
+        <p><strong>Stack:</strong> Python, Ollama, llama3.2:1b, NVIDIA Jetson, AST, SQLite, FastAPI, React.</p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://satya-setu-v2-frontend.vercel.app/verify">
           <img src="https://res.cloudinary.com/dzqtx9kms/image/upload/v1770098254/satyasetu_bkkhsj.png" width="100%" alt="SatyaSetu Preview" />
         </a>
         <h3>SatyaSetu</h3>
-        <p>National-scale academic document verification platform.</p>
-        <p><strong>Stack:</strong> Node.js, Redis, worker queues, blockchain, OCR.</p>
+        <p>SIH 2025-winning academic verification platform (~92% CV accuracy, ~45% lower latency, tamper-proof blockchain ledger targeting 500+ institutions).</p>
+        <p><strong>Stack:</strong> OCR, YOLO, Vision Transformers, Node.js, Express.js, Redis, Worker Queues, Blockchain.</p>
       </td>
       <td width="50%" valign="top">
         <a href="https://mmmut.xyz/">
