@@ -147,6 +147,14 @@ engineering.bias scalable products, measurable performance, reliable delivery
 ## GitHub Signal
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShadowGuy01234/Shadowguy01234/main/profile-3d-contrib/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShadowGuy01234/Shadowguy01234/main/profile-3d-contrib/profile-green.svg" />
+    <img src="https://raw.githubusercontent.com/ShadowGuy01234/Shadowguy01234/main/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D Contribution Graph" />
+  </picture>
+</div>
+
+<div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ShadowGuy01234&show_icons=true&rank_icon=github&hide_border=true&title_color=00bcd4&icon_color=00bcd4&text_color=c9d1d9&bg_color=00000000" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShadowGuy01234&layout=compact&hide_border=true&title_color=00bcd4&text_color=c9d1d9&bg_color=00000000" alt="Top Languages" />
 </div>
